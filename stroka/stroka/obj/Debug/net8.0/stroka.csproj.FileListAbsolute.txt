@@ -1,0 +1,14 @@
+F:\visual studio\с#\stroka\stroka\bin\Debug\net8.0\stroka.exe
+F:\visual studio\с#\stroka\stroka\bin\Debug\net8.0\stroka.deps.json
+F:\visual studio\с#\stroka\stroka\bin\Debug\net8.0\stroka.runtimeconfig.json
+F:\visual studio\с#\stroka\stroka\bin\Debug\net8.0\stroka.dll
+F:\visual studio\с#\stroka\stroka\bin\Debug\net8.0\stroka.pdb
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.GeneratedMSBuildEditorConfig.editorconfig
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.AssemblyInfoInputs.cache
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.AssemblyInfo.cs
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.csproj.CoreCompileInputs.cache
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.dll
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\refint\stroka.dll
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.pdb
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\stroka.genruntimeconfig.cache
+F:\visual studio\с#\stroka\stroka\obj\Debug\net8.0\ref\stroka.dll
